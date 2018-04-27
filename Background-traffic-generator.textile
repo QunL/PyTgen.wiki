@@ -2,6 +2,9 @@ Background traffic generator
 liqun@outlook.com
 2018-4-17
 
+
+"link":https://docs.google.com/document/d/e/2PACX-1vT4k_YOJ4xZnR5Rb4iF3LcGiNAh6Cr3X4NGW-WeqpvIj4Tkia0dF4BK4nkhhAt3tHx1HgL6alc14X60/pub
+
 Requirement
 After we build a virtual network, we need background traffic generator, or there is no network traffic in the network if we don’t use it.
 
